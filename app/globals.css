@@ -10,7 +10,10 @@ html {
 
 body {
   margin: 0;
-  background: radial-gradient(#bd2032, #e0e3de);
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f2f4f8, #e6e9ef);
+  color: #222;
+  padding-top: 72px;
 }
 
 .not-found,
@@ -19,26 +22,25 @@ body {
   text-align: center;
 }
 
-.not-found {
-  margin-top: 5rem;
-  text-align: center;
-}
-
 .not-found h1 {
-  font-size: 5rem;
-  margin: 0px;
+  font-size: 4rem;
+  margin: 0;
   font-weight: 900;
-  color: #000000;
+  color: #000;
   text-transform: uppercase;
-  background: linear-gradient(90deg, #ebe5e5, #e7e5e0);
-  -webkit-text-fill-color: transparent;
-  background-size: cover;
-  background-position: center;
   font-family: "Montserrat", sans-serif;
 }
 
 .not-found p {
-  font-size: 1.5rem;
-  font-weight: 500;
+  font-size: 1.4rem;
   color: #1720c1;
+}
+
+.error h1 {
+  font-size: 3rem;
+  color: #c0392b;
+}
+
+.error p {
+  font-size: 1.2rem;
 }
