@@ -3,101 +3,144 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px;
+  padding: 2.5rem 1.25rem;
+  background: #f9fafb;
 }
 
 .productDetail {
   display: flex;
-  gap: 30px;
-  max-width: 900px;
+  gap: 3rem;
+  max-width: 1000px;
   width: 100%;
-  background: #fff;
-  border-radius: 12px;
-  padding: 25px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
 }
 
 .imageWrapper {
   position: relative;
-  width: 350px;
-  height: 350px;
+  width: 420px;
+  height: 420px;
   flex-shrink: 0;
+  background: #f3f4f6;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .productImage {
   object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.imageWrapper:hover .productImage {
+  transform: scale(1.06);
 }
 
 .info {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 0.75rem;
 }
 
 .title {
-  font-size: 1.6rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.25;
 }
 
 .category {
-  color: #777;
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.1);
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  width: fit-content;
   text-transform: capitalize;
 }
 
 .price {
-  font-size: 1.4rem;
-  font-weight: bold;
-  color: #0d6efd;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #16a34a;
+  margin-top: 0.25rem;
 }
 
 .description {
-  line-height: 1.6;
-  color: #444;
+  margin-top: 0.5rem;
+  line-height: 1.7;
+  color: #4b5563;
+  font-size: 0.95rem;
+  max-width: 480px;
 }
 
-
 .backButton {
+  margin-top: 1.5rem;
   display: inline-block;
-  margin-top: 1rem;
-  padding: 0.5rem 1rem;
-  background-color: #0070f3;
-  color: white;
+  width: fit-content;
+  padding: 0.6rem 1.3rem;
+  background: #2563eb;
+  color: #ffffff;
   text-decoration: none;
-  border-radius: 5px;
-  transition: background 0.2s ease;
+  border-radius: 10px;
+  font-weight: 600;
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease;
 }
 
 .backButton:hover {
-  background-color: #005bb5;
+  background: #1d4ed8;
+  transform: translateY(-1px);
 }
 
-
 .emptyState {
-  min-height: 60vh;
+  min-height: 70vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
+  color: #6b7280;
 }
 
 .emptyState h2 {
   font-size: 2rem;
   margin-bottom: 0.5rem;
+  color: #111827;
 }
 
 .emptyState p {
-  color: #666;
+  margin-bottom: 1.2rem;
 }
 
-
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .productDetail {
     flex-direction: column;
-    align-items: center;
+    padding: 1.5rem;
+    gap: 2rem;
   }
 
   .imageWrapper {
     width: 100%;
-    height: 300px;
+    height: 320px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .price {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    max-width: 100%;
   }
 }

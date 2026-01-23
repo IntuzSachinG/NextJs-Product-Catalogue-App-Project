@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import ProductsPage from "./productList";
+import ProductListContainer from "@/components/products/ProductListContainer";
 import classes from "./productList.module.css";
 
 export default function AllProducts({ searchParams }) {
@@ -7,7 +7,7 @@ export default function AllProducts({ searchParams }) {
     <Suspense
       fallback={<p className={classes.loading}>Fetching products...</p>}
     >
-      <ProductsPage searchParams={searchParams} />
+      <ProductListContainer searchParams={searchParams} />
     </Suspense>
   );
 }

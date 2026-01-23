@@ -2,7 +2,8 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
-import classes from "./productList.module.css";
+import classes from "../../app/products/productList.module.css";
+
 
 export default function SearchBox() {
   const router = useRouter();
@@ -37,4 +38,3 @@ export default function SearchBox() {
     />
   );
 }
-

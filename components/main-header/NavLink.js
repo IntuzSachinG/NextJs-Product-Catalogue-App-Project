@@ -7,10 +7,12 @@ export default function NavLink({ href, children }) {
   const pathname = usePathname();
   const isActive = href === "/" ? pathname === "/" : pathname.startsWith(href);
 
-  if (isActive) return null;
+  if (isActive) {
+    return null;
+  }
 
   return (
-    <Link href={href} className={classes.link}>
+    <Link href={href} prefetch={false} className={classes.link}>
       {children}
     </Link>
   );

@@ -1,7 +1,8 @@
-"use client"; 
+"use client";
+
 import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import classes from "./productList.module.css"
+import classes from "../../app/products/productList.module.css";
 
 export default function PriceRangeFilter() {
   const router = useRouter();
