@@ -1,5 +1,6 @@
 import MainHeader from "@/components/main-header/main-header";
 import "./globals.css";
+import MainFooter from "@/components/main-footer/main-footer";
 
 export const metadata = {
   title: "Product Catalog",
@@ -12,6 +13,7 @@ export default function RootLayout({ children }) {
       <body>
         <MainHeader />
         {children}
+        <MainFooter/>
       </body>
     </html>
   );
