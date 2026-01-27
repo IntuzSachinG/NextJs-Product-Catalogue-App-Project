@@ -2,6 +2,7 @@ import classes from "./page.module.css";
 
 export default function HomePage() {
   return (
+    <div className={classes.body}>
     <main className={classes.main}>
       <h1>Welcome to Your Dream World</h1>
       <p>
@@ -9,5 +10,6 @@ export default function HomePage() {
         products or explore more.
       </p>
     </main>
+    </div>
   );
 }
