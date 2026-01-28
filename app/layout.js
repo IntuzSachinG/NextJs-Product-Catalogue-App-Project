@@ -12,8 +12,8 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <MainHeader />
-        {children}
-        <MainFooter/>
+        <main style={{ flex: 1 }}>{children}</main>
+        <MainFooter />
       </body>
     </html>
   );

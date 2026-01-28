@@ -13,11 +13,10 @@
 }
 
 .main {
-  
   text-align: center;
   color: #ffffff;
   max-width: 900px;
-  padding: 2rem;
+  padding-bottom: 70px;
 }
 
 .main h1 {

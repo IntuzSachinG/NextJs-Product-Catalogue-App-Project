@@ -1,53 +1,43 @@
 .footer {
   width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(10px);
   border-top: 1px solid rgba(0, 0, 0, 0.05);
-  position:sticky;
-  z-index: 1000;
-  padding: 1rem 1.5rem;
-  margin-top: auto;
+  padding: 0.45rem 1rem;
 }
 
 .nav {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
 }
 
 .brand {
-  font-size: 1.3rem;
-  font-weight: 800;
+  font-size: 1rem;
+  font-weight: 700;
   color: #2563eb;
-  letter-spacing: 0.3px;
   text-decoration: none;
-  cursor: pointer;
-}
-
-.brand:hover {
-  opacity: 0.85;
 }
 
 .list {
   list-style: none;
   display: flex;
-  gap: 1.8rem;
+  gap: 1rem;
   margin: 0;
   padding: 0;
-  align-items: center;
 }
 
 .link {
   text-decoration: none;
   color: #374151;
   font-weight: 600;
-  font-size: 0.95rem;
-  position: relative;
-  padding: 0.3rem 0;
-  transition: color 0.2s ease;
+  font-size: 0.85rem;
 }
 
 .link:hover {
@@ -57,28 +47,16 @@
 .bottomBar {
   text-align: center;
   color: #6b7280;
-  font-size: 0.85rem;
-  margin-top: 1rem;
+  font-size: 0.7rem;
+  margin-top: 0.25rem;
 }
 
 @media (max-width: 600px) {
-  .nav {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0.7rem 1rem;
-    gap: 0.8rem;
-  }
-
   .brand {
-    font-size: 1.1rem;
-  }
-
-  .list {
-    gap: 1rem;
-    flex-wrap: wrap;
+    font-size: 0.95rem;
   }
 
   .link {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
   }
 }
